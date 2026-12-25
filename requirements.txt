@@ -6,4 +6,4 @@ opencv-python==4.11.0.86
 
 googletrans==4.0.0rc1
 
-NOTE: Create CONDA env for better performance and use GPU accelerate for faster training speed (recommended)
+NOTE: Create CONDA env for better performance and use GPU accelerate for faster training speed (recommended) and archive.zip is dataset. 
